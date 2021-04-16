@@ -1,0 +1,1 @@
+Creare una pagina html per per il recupero dei dati del sensore di temperatura
